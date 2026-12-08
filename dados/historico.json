@@ -540,5 +540,42 @@
             "id": 17
         },
         "timestamp": "19/11/2026 15:33:29"
+    },
+    {
+        "acao": "Chamado para atendimento",
+        "paciente_id": 11,
+        "medico_id": null,
+        "dados_anteriores": [],
+        "dados_novos": {
+            "nome": "teste numero 2 se nao funcionar eu vou trancar o curso",
+            "gravidade": "3",
+            "id": 11
+        },
+        "timestamp": "08/12/2026 19:51:48"
+    },
+    {
+        "acao": "Chamado para atendimento",
+        "paciente_id": 14,
+        "medico_id": null,
+        "dados_anteriores": [],
+        "dados_novos": {
+            "nome": "joao pedro pacheco",
+            "gravidade": "3",
+            "id": 14
+        },
+        "timestamp": "08/12/2026 19:54:15"
+    },
+    {
+        "acao": "Chamado para atendimento",
+        "paciente_id": null,
+        "medico_id": null,
+        "dados_anteriores": [],
+        "dados_novos": {
+            "nome": "lpado",
+            "gravidade": "2",
+            "status": "Realocado para Leito",
+            "observacao": "Atendimento realizado"
+        },
+        "timestamp": "08/12/2026 19:54:22"
     }
 ]

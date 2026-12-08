@@ -32,8 +32,6 @@ $telas = [
 
     'historico' => 'Histórico de ações',
 
-    'medicos' => 'Médicos e especialidades',
-
     'relatorios' => 'Relatórios e estatísticas'
 
 ];
@@ -564,49 +562,7 @@ if (!in_array($ordem, ['nome', 'gravidade'], true)) {
 
                         <?php break;
 
-                    case 'medicos': ?>
-
-                        <div class="card">
-
-                            <h2>Equipe médica</h2>
-
-                            <div class="tabela-container" tabindex="0" role="region" aria-label="Equipe médica">
-
-                                <table>
-
-                                    <thead>
-
-                                        <tr>
-
-                                            <th>Nome</th>
-
-                                            <th>Especialidade</th>
-
-                                            <th>Setor</th>
-
-                                            <th>Situação</th>
-
-                                        </tr>
-
-                                    </thead>
-
-                                    <tbody>
-
-                                        <tr>
-
-                                            <td colspan="4" class="vazio">Equipe indisponível para consulta.</td>
-
-                                        </tr>
-
-                                    </tbody>
-
-                                </table>
-
-                            </div>
-
-                        </div>
-
-                        <?php break;
+                    
 
                     case 'relatorios': ?>
 

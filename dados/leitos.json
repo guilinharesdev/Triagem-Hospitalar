@@ -61,8 +61,8 @@
         },
         {
             "id": 11,
-            "ocupado": false,
-            "paciente_id": null
+            "ocupado": true,
+            "paciente_id": 18
         },
         {
             "id": 12,
