@@ -577,5 +577,17 @@
             "observacao": "Atendimento realizado"
         },
         "timestamp": "08/12/2026 19:54:22"
+    },
+    {
+        "acao": "Chamado para atendimento",
+        "paciente_id": 5,
+        "medico_id": null,
+        "dados_anteriores": [],
+        "dados_novos": {
+            "nome": "Loja",
+            "gravidade": "2",
+            "id": 5
+        },
+        "timestamp": "10/12/2026 19:33:35"
     }
 ]

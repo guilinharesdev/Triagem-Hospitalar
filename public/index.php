@@ -184,21 +184,7 @@ if (!in_array($ordem, ['nome', 'gravidade'], true)) {
 
                         <!-- Painel: somente resumo e atalhos. -->
 
-                        <div class="indicadores">
-
-                            <?php foreach (['Pacientes na fila', 'Atendimentos realizados', 'Leitos ocupados'] as $indicador): ?>
-
-                                <article class="card indicador">
-
-                                    <h2><?= $indicador ?></h2><strong aria-label="Indisponível">—</strong><small>Informação
-
-                                        indisponível</small>
-
-                                </article>
-
-                            <?php endforeach; ?>
-
-                        </div>
+                        
 
                         <div class="acoes"><a class="btn btn-primario" href="index.php?tela=cadastro">+ Cadastrar paciente</a><a
                                 class="btn" href="index.php?tela=fila">Ver fila de espera →</a></div>
@@ -615,11 +601,7 @@ if (!in_array($ordem, ['nome', 'gravidade'], true)) {
 
         </main>
 
-        <footer><span>VitaCare · Projeto de Lógica de Programação</span><a href="feedback.html">Sobre o retorno do
-
-                cadastro</a><small>Prof. Leonardo Lucena · Antonio Bernardo · Guilherme Linhares · João Pedro · Lucas
-
-                Rafael</small></footer>
+        
 
     </div>
 
