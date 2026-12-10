@@ -189,16 +189,7 @@ if (!in_array($ordem, ['nome', 'gravidade'], true)) {
                         <div class="acoes"><a class="btn btn-primario" href="index.php?tela=cadastro">+ Cadastrar paciente</a><a
                                 class="btn" href="index.php?tela=fila">Ver fila de espera →</a></div>
 
-                        <article class="card proximo">
-
-                            <h2>Próximo paciente</h2>
-
-                            <p>A fila ainda não está disponível para consulta.</p>
-
-                        </article>
-
-                        <p class="nota">Os dados de atendimento não estão conectados nesta versão da interface.</p>
-
+                        
                         <?php break;
 
                     case 'cadastro': ?>
