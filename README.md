@@ -22,10 +22,10 @@ O foco do trabalho é a aplicação prática de **estruturas de dados lineares**
 
 | Nome | Responsabilidade |
 |------|------------------|
-| Antonio Bernardo | _Ex.: Cadastro e banco local_ |
-| Guilherme Linhares | _Ex.: Fila e leitos_ |
-| João Pedro | _Ex.: Pilha, busca e ordenação_ |
-| Lucas Rafael | _Ex.: Estatísticas, médicos e relatórios_ |
+| João Pedro | _Ex.: Fila e Interface_ |
+| Guilherme Linhares | _Ex.:Cadastro e leitos_ |
+| Antonio Bernardo | _Ex.: busca e ordenação_ |
+| Lucas Rafael | _Ex.: Pilha e relatórios_ |
 
 **Disciplina:** Lógica de Programação
 **Professor:** Leonardo Lucena
