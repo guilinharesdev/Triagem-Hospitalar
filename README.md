@@ -1,7 +1,7 @@
 # 🏥 Sistema de Atendimento e Triagem Hospitalar
 
 > Projeto Prático de **Lógica de Programação** — Proposta 1
-> Desenvolvido em **PHP** (modo terminal / CLI), sem banco de dados externo.
+> Desenvolvido em **PHP**, sem banco de dados externo.
 
 ---
 
@@ -22,10 +22,10 @@ O foco do trabalho é a aplicação prática de **estruturas de dados lineares**
 
 | Nome | Responsabilidade |
 |------|------------------|
-| João Pedro | _Ex.: Fila e Interface_ |
-| Guilherme Linhares | _Ex.:Cadastro e leitos_ |
-| Antonio Bernardo | _Ex.: busca e ordenação_ |
-| Lucas Rafael | _Ex.: Pilha e relatórios_ |
+| João Pedro | _Fila e Interface_ |
+| Guilherme Linhares | _Cadastro e leitos_ |
+| Antonio Bernardo | _Busca e ordenação_ |
+| Lucas Rafael | _Pilha e relatórios_ |
 
 **Disciplina:** Lógica de Programação
 **Professor:** Leonardo Lucena
